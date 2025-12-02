@@ -14,7 +14,7 @@ int main(void){
     char** args = parse(line, " ");
     double der = derivative(args, x);
 
-    printf("The derivative of the function at point 4 is: %.2lf\n", der);
+    printf("The derivative of the function at point %lf is: %.2lf\n",x, der);
 
 
     return 0;

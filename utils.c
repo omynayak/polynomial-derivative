@@ -46,8 +46,10 @@ double derivative(char** terms, double x){
         else if (x_pos) 
             exponent = 1;
 
-        if (exponent != 0)
-            sum += coeff * exponent * pow(x, exponent - 1);
+        if (exponent != 0){
+            double h = 0.00001;
+            sum += coeff * (pow(x + h, exponent) - pow(x, exponent))/h;
+        }
 
         free(parts);
         free(term_copy);
